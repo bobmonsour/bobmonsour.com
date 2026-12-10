@@ -49,7 +49,7 @@ pre[class*="language-"] {
 .token.prolog,
 .token.doctype,
 .token.cdata {
-  color: slategray;
+  color: #83919e; /* was slategray; lightened to 4.6:1 on #272822 */
 }
 
 .token.punctuation {
@@ -65,7 +65,7 @@ pre[class*="language-"] {
 .token.constant,
 .token.symbol,
 .token.deleted {
-  color: #f92672;
+  color: #fa4e8c; /* was #f92672; lightened to 4.6:1 on #272822 */
 }
 
 .token.boolean,
