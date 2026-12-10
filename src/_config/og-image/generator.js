@@ -116,6 +116,7 @@ function buildTree(title, date, avatarDataUri) {
 							right: "60px",
 							borderRadius: "9999px",
 							border: "4px solid #c7e2f6",
+							boxSizing: "border-box",
 						},
 					},
 				},
