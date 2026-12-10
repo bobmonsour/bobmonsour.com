@@ -7,7 +7,7 @@
   "scripts": {
     "build": "npx @11ty/eleventy",
     "postbuild": "npm run pagefind",
-    "deploy": "npm run build && wrangler deploy",
+    "deploy": "npm run clean && npm run build && wrangler deploy",
     "debug": "DEBUG=Eleventy* npx @11ty/eleventy --serve",
     "start": "npx @11ty/eleventy --serve",
     "postdev": "npm run pagefind -- --serve",
