@@ -478,19 +478,20 @@ pre:has(code) button {
   border-top: var(--accent-width) solid var(--accent-line);
   border-left: var(--accent-width) solid var(--accent-line);
   color: var(--text-color);
+  background-color: var(--bg-primary);
   text-decoration: none;
   font-size: var(--step-0);
   transition: opacity 0.15s ease;
 }
 .stt:hover {
   opacity: 0.6;
-  background-color: transparent;
+  background-color: var(--bg-primary);
   color: var(--text-color);
 }
 .stt:focus-visible {
   outline: 2px solid var(--text-color);
   outline-offset: 2px;
-  background-color: transparent;
+  background-color: var(--bg-primary);
 }
 
 .taglist {
