@@ -335,6 +335,12 @@ nav a[aria-current="page"] {
   margin-block-end: var(--space-xs);
 }
 
+/* Space between a YouTube embed and a following paragraph in posts
+   (cards have their own spacing above) */
+lite-youtube:not(.card lite-youtube) + p {
+  margin-block-start: var(--space-s);
+}
+
 /* === Project image link hover === */
 .image-link:hover,
 .image-link:focus {
