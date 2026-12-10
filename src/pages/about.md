@@ -10,7 +10,7 @@ pagefindIndex: true
 
 # {{ title }}
 
-![Bob, circa 2009](/assets/img/about-bob.jpg){.round-img loading="eager" sizes="100px" style="margin: .5em auto;"}
+![Bob as a young boy](/assets/img/young-bob-avatar.jpg){.round-img loading="eager" sizes="100px" style="margin: .5em auto;"}
 
 _If you're wondering about those background images that **used to** appear on the site, [here's the story](/background-images/)._
 
