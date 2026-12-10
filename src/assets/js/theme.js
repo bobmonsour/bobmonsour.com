@@ -12,8 +12,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function closeThemePanel() {
     toggle.setAttribute('aria-expanded', 'false');
+    // Return focus to the toggle if it was inside the panel, since inert
+    // would otherwise drop it to <body>.
+    if (panel.contains(document.activeElement)) toggle.focus();
     panel.classList.remove('visible');
-    panel.setAttribute('aria-hidden', 'true');
+    panel.inert = true;
   }
 
   // Toggle panel visibility
@@ -21,7 +24,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var expanded = toggle.getAttribute('aria-expanded') === 'true';
     toggle.setAttribute('aria-expanded', String(!expanded));
     panel.classList.toggle('visible');
-    panel.setAttribute('aria-hidden', String(expanded));
+    panel.inert = expanded;
   });
 
   // Escape key closes theme panel

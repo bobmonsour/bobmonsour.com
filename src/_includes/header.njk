@@ -22,7 +22,6 @@
     autocomplete="off"
     spellcheck="false"
     aria-controls="search-overlay"
-    aria-expanded="false"
   >
   <button class="search-toggle" type="button" aria-label="Search" aria-controls="search-overlay" aria-expanded="false">
     <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
@@ -34,7 +33,7 @@
       <use href="#icon-sun"></use>
     </svg>
   </button>
-  <div id="theme-panel" class="theme-panel" role="group" aria-labelledby="theme-legend" aria-hidden="true">
+  <div id="theme-panel" class="theme-panel" role="group" aria-labelledby="theme-legend" inert>
     <span id="theme-legend" class="visually-hidden">Theme</span>
     <label>
       <input type="radio" name="theme" value="auto">

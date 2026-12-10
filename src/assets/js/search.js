@@ -199,13 +199,11 @@ function showUnavailable() {
 
 function openOverlay() {
   overlay.hidden = false;
-  navInput.setAttribute("aria-expanded", "true");
   toggleBtn.setAttribute("aria-expanded", "true");
 }
 
 function closeOverlay() {
   overlay.hidden = true;
-  navInput.setAttribute("aria-expanded", "false");
   toggleBtn.setAttribute("aria-expanded", "false");
   if (debounceHandle) clearTimeout(debounceHandle);
 }
