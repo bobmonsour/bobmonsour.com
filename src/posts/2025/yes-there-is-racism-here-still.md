@@ -13,7 +13,9 @@ I've read Bryan Stevenson's book [Just Mercy](https://bookshop.org/p/books/just-
 
 And here is Bryan sharing his experiences as a Black lawyer in the US:
 
-<iframe width="447" height="795" src="https://www.youtube.com/embed/ShNDiM_LZLU" title="The Exhausting Reality of Being a Black Lawyer - Bryan Stevenson&#39;s Truth" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% set videoTitle = "The Exhausting Reality of Being a Black Lawyer - Bryan Stevenson's Truth" %}
+{% set videoId = "ShNDiM_LZLU" %}
+{% include 'youtube.njk' %}
 
 I am not at all shocked by this, but I'm very disappointed.
 
