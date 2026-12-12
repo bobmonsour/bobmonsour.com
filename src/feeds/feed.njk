@@ -12,7 +12,8 @@ eleventyExcludeFromCollections: true
   {% set postslist = collections.posts | reverse %}
   {% set latest_posts = postslist.slice(0,20) %}
   <updated>{{ latest_posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
-  <id>{{ site.url }}/</id>
+  {#- Permanent feed ID: keeps its original www address so feed readers see the same feed -#}
+  <id>https://www.bobmonsour.com/</id>
   <author>
     <name>{{ site.author.name }}</name>
     <email>{{ site.author.email }}</email>

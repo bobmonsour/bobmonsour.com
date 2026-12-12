@@ -2,7 +2,7 @@ export default {
   title: "Bob Monsour's personal website",
   description:
     "Hi! I'm Bob Monsour. I'm a web hobbyist that enjoys building websites with 11ty and writing about things.",
-  url: "https://www.bobmonsour.com",
+  url: "https://bobmonsour.com",
   locale: "en",
   author: {
     name: "Bob Monsour",
